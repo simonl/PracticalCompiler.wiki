@@ -1,4 +1,4 @@
-Well-Typed expressions are separated into three categories: Universe, Type, Term.
+***Well-Typed expressions are separated into three categories: Universe, Type, Term.
 Universes are to types as types are to terms. The base universe is usually called 'type'.
   For example, we have (3 : int), three is an int, and (int : type), 'int' is a type. For short, we can combine these assertions (3 : int : type). This triple structure is mirrored at every level, ("Hello" : string : type), (string : type : kind), (list : type -> type : kind), etc. That is what I mean by the three categories.
 
